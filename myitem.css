@@ -1,0 +1,84 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap');
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+body{
+    width:100%;
+    height:auto;
+    user-select: none;
+    background: #ffffffef;
+}
+.list, .pays{
+    width:80%;
+    height:auto;
+    margin:40px auto;
+}
+.cont{
+    width:100%;
+    border: 1px solid #96969647;
+    border-radius: 4px;
+    border-collapse: collapse;
+    font-family: "DM Sans", sans-serif;
+}
+.cont th{
+    background: #e7e3e3;
+    padding:4px;
+}
+.cont thead tr th{
+    text-align: center;
+}
+.cont tr{
+    width:100%;
+    padding:2px;
+    text-align: center;
+}
+.cont tbody td{
+    padding:4px 12px;
+}
+.cont tbody td .fa-trash-can{
+    margin-left:10px;
+    font-size: 14px;
+    color:rgb(221, 65, 18);
+    cursor: pointer;
+}
+.total tbody td.picture a{
+    cursor: pointer;
+    text-decoration: none;
+}
+.cont tbody td.picture{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+}
+.cont tbody td img{
+    height:90px;
+}
+.cont tbody td.pay{
+    align-items: center;
+    justify-content: center;
+    display:flex;
+    gap:20px;
+}
+.cont tbody td.pay button{
+    border: 1px solid transparent;
+    outline: none;
+    background: transparent;
+    padding:0;
+    cursor: pointer;
+}
+.cont tbody td.pay button img{
+    height:44px;
+    margin:0;
+    padding:0;
+}
+.cont tbody td.pay img{
+    height:44px;
+    padding:4px 8px;
+    border: 1px solid #fff;
+}
+.cont tbody td.pay img:hover{
+    height:44px;
+    border: 1px solid #e9e5e5;
+}

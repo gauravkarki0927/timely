@@ -1,0 +1,263 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap');
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+body{
+    width:100%;
+    height:auto;
+    user-select: none;
+    background: #ffffffef;
+}
+.box{
+    height:auto;
+    width:100%;
+    margin: 4px auto;
+}
+.box .acc{
+    height:60px;
+    width:90%;
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    margin:auto;
+}
+.box .left {
+    margin:4px;
+    width:500px;
+    display:flex;
+    flex-direction: row;
+    gap:20px;
+    align-items: center;
+}
+.box .acc .left img{
+    height:60px;
+    display:inline-block;
+}
+.box .acc .active{
+    width:100px;
+    margin:6px;
+}
+.box .active img{
+    display:flex;
+    float:right;
+    height:50px;
+    border: 2px solid #3d68a1;
+    cursor: pointer;
+    border-radius: 50%;
+}
+.box .top{
+    width:90%;
+    margin:auto;
+    display:flex;
+    justify-content: center;
+    height:40px;
+    gap:2px;
+}
+.box .top button{
+    padding:4px 12px;
+    width:25%;
+    border:none;
+    outline:none;
+    background: rgb(39, 160, 39);
+    cursor: pointer;
+    color:#fff;
+}
+.box .top button:hover{
+    background: rgb(32, 136, 32);
+}
+
+/*products*/
+.container{
+    width:90%;
+    height:auto;
+    margin: 60px auto;
+}
+.container .moreproduct{
+    height:auto;
+    display:flex;
+    flex-wrap: wrap;
+    box-sizing: border-box;
+    padding: 0 20px;
+    margin-left: 60px;
+}
+.container .moreproduct tbody{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+}
+.container .moreproduct .show{
+    height:400px;
+    width:260px;
+    display:flex;
+    gap:40px;
+    align-items: center;
+    flex-direction: column;
+}
+.container .moreproduct .show .proimg img{
+    border:1px solid rgba(158, 158, 158, 0.199);
+    border-radius: 4px;
+    background: #fff;
+    height:250px;
+    cursor: pointer;
+}
+.container .moreproduct .show .pro-det{
+    padding: 0 24px;
+}
+.container .moreproduct .show .pro-det p{
+    margin: 4px 0;
+}
+.container .moreproduct .show .pro-det p i{
+    color:rgb(223, 109, 16);
+}
+
+/*add products*/
+.newpro{
+    display:none;
+    position:absolute;
+    top:50%;
+    left:50%;
+    transform:translate(-50%,-50%);
+    height:auto;
+    width:700px;
+    background:  rgb(204, 204, 204);
+    border-radius: 4px;
+}
+.newpro form{
+    display:block;
+    justify-content: center;
+    padding:20px;
+}
+.newpro form i{
+    display:flex;
+    float:right;
+    color:rgb(167, 10, 10);
+    cursor: pointer;
+    padding:1px 3px;
+    border:1px solid #f1eeeeb9;
+}
+.newpro form i:hover{
+    border:1px solid #ffffffb9;
+}
+.newpro form .datas{
+    display:flex;
+    flex-wrap: wrap;
+    gap:30px;
+    margin:2px;
+    font-family: "DM Sans", sans-serif;
+}
+.newpro form .datas .left{
+    width:300px;
+    display:block;
+    margin:0;
+}
+.newpro form .datas .left label{
+    display:block;
+    width:100%;
+    margin-top:8px;
+    margin-bottom: 8px;
+}
+.newpro form .datas input[type=text]{
+    width:100%;
+    border:1px solid rgba(109, 109, 109, 0.514);
+    padding: 6px 8px;
+    border-radius: 4px;
+    outline:none;
+}
+.newpro form .datas input[type=text]:focus{
+    border:1px solid rgb(24, 117, 24);
+}
+.newpro form .datas .right{
+    width:300px;
+}
+.newpro form .datas .right label{
+    display:block;
+    margin-top:8px;
+    margin-bottom: 8px;
+    width:100%;
+}
+.newpro form .mbox{
+    display:flex;
+    flex-direction: column;
+    width:100%;
+}
+.newpro form .mbox label{
+    margin:4px;
+    font-family: "DM Sans", sans-serif;
+}
+.newpro form .mbox textarea{
+    resize: none;
+    border:1px solid rgba(90, 90, 90, 0.445);
+    padding:6px;
+    outline:none;
+    border-radius: 4px;
+    margin:4px;
+}
+.newpro form .mbox textarea:focus{
+    border:1px solid rgb(24, 117, 24);
+}
+.newpro form button{
+    margin:8px;
+    padding:7px 12px;
+    border:none;
+    outline:none;
+    background: rgb(18, 122, 96);
+    color:#fff;
+    border-radius: 2px;
+    cursor: pointer;
+}
+.newpro form button:hover{
+    background: rgb(17, 112, 88);
+}
+.list, .payment{
+    width:90%;
+    height:auto;
+    margin:40px auto;
+    display:none;
+}
+.list .cont, .payment .cont{
+    width:100%;
+    border: 1px solid #96969647;
+    border-radius: 4px;
+    border-collapse: collapse;
+}
+.list .cont th, .payment .cont th{
+    background: #e7e3e3;
+    padding:4px;
+}
+.list .cont thead tr th, .payment .cont thead tr th{
+    text-align: center;
+}
+.list .cont tr, .list .cont tr{
+    width:100%;
+    text-align: left;
+    padding:2px;
+}
+.list .cont tbody td, .payment .cont tbody td{
+    padding:4px 12px;
+}
+.list .cont tbody td i, .payment .cont tbody td i{
+    margin-left:10px;
+    font-size: 14px;
+    color:rgb(221, 65, 18);
+    cursor: pointer;
+}
+.total tbody td.picture a{
+    cursor: pointer;
+    text-decoration: none;
+}
+.list .cont tbody td.picture, .payment .cont tbody td.picture{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+}
+.list .cont tbody td img, .payment .cont tbody td img{
+    height:90px;
+}
+.list .cont tbody td.pay img, .payment .cont tbody td.pay img{
+    height:40px;
+}
+.cont{
+    font-family: "DM Sans", sans-serif;
+}

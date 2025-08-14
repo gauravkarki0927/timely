@@ -1,0 +1,189 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap');
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+body{
+    width:100%;
+    height:auto;
+    user-select: none;
+    background: #ffffffef;
+}
+
+.box{
+    width:100%;
+    padding:8px;
+    justify-content: center;
+    display: flex;
+}
+.banner{
+    height:480px;
+    margin:0 140px;
+    width:100%;
+}
+.banner img{
+    height:480px;
+}
+
+/*all products*/
+.main{
+    margin:40px 160px;
+    margin-bottom:0px;
+    display:flex;
+    height:34px;
+    line-height: 34px;
+}
+.main .morep{
+    font-weight: 600;
+    font-size: 21px;
+}
+.main .sort{
+    display:flex;
+}
+.main .sort p{
+    padding:2px;
+    margin-left:24px;
+    font-weight: bold;
+}
+.main .sort .prc{
+    margin: 0 8px;
+}
+.main .sort .prc ul.dw li{
+    display:inline-block;
+    position: relative;
+    width:80px;
+    line-height: 36px;
+}
+.main .sort .prc ul.dw li .sortlink{
+    display:block;
+    text-decoration: none;
+    padding-left: 6px;
+    color:#000;
+}
+.main .sort .prc ul.dw li ul.dropdown{
+    position: absolute;
+    z-index: 999;
+    display:none;
+    background: #ffffff;
+    box-shadow: 0 0 16px 8px rgba(132, 132, 132, 0.219);
+    border-radius: 6px;
+}
+.main .sort .prc ul.dw li ul.dropdown li{
+    display:block;
+    font-weight: 400;
+    font-size: 14px;
+}
+.main .sort .prc ul li:hover ul.dropdown{
+    display:block;
+}
+.main .sort .prc ul li:hover ul.dropdown button{
+    outline:none;
+    border:none;
+    background: none;
+    width:100%;
+    text-align: left;
+    padding-left: 8px;
+}
+.main .sort .prc .dw li .dropdown li:hover{
+    background: #cecece;
+}
+
+.main .src{
+    border:1px solid rgba(134, 134, 134, 0.521);
+    border-radius: 4px;
+    position: absolute;
+    right:240px;
+    height:30px;
+    line-height: 30px;
+    margin:2px;
+    padding: 0 4px;
+}
+.main .src input{
+    border:none;
+    outline:none;
+    padding:2px 14px;
+    margin:none;
+    background: transparent;
+}
+.main .src button{
+    border:none;
+    background: transparent;
+    outline:none;
+    cursor:pointer;
+}
+.main .src button i{
+    font-size: 16px;
+    color:rgba(32, 32, 29, 0.521);
+}
+
+/*new container*/
+.container{
+    width:90%;
+    margin: 60px auto;
+}
+.container .moreproduct{
+    height:auto;
+    display:flex;
+    flex-wrap: wrap;
+    box-sizing: border-box;
+    padding: 0 20px;
+    margin-left: 60px;
+}
+.container .moreproduct tbody{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+}
+.container .moreproduct .show{
+    height:400px;
+    width:260px;
+    display:flex;
+    gap:40px;
+    align-items: center;
+    flex-direction: column;
+}
+.container .moreproduct .show .proimg img{
+    border:1px solid rgba(158, 158, 158, 0.199);
+    border-radius: 4px;
+    background: #fff;
+    height:250px;
+    cursor: pointer;
+}
+.container .moreproduct .show .pro-det{
+    padding: 0 24px;
+}
+.container .moreproduct .show .pro-det p{
+    margin: 4px 0;
+}
+.container .moreproduct .show .pro-det p i{
+    color:rgb(223, 109, 16);
+}
+.pagination{
+    width:80%;
+    height:40px;
+    margin:40px auto;
+    display:flex;
+    justify-content: center;
+    gap:40px;
+}
+.pagination input[type=button]{
+    padding:6px 12px;
+    border:1px solid #e9e7e7;
+    outline:none;
+    text-align: center;
+    background: #f3f3f3;
+    cursor: pointer;
+    font-family: "DM Sans", sans-serif;
+}
+.pagination input[type=button]:hover{
+    background: #dad6d6;
+}
+.pagination input[type=text]{
+    padding:6px 12px;
+    width:60px;
+    border:none;
+    outline:none;
+    text-align: center;
+    font-family: "DM Sans", sans-serif;
+}

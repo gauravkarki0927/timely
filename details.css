@@ -1,0 +1,155 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+body{
+    width:100%;
+    user-select: none;
+    height:auto;
+}
+
+/*details box*/
+.box{
+    height:80vh;
+    width:70%;
+    margin:12px auto;
+    padding:4px;
+    display:flex;
+}
+.box .left{
+    height:400px;
+    display:grid;
+    width:50%;
+    border:2px solid rgba(158, 158, 158, 0.096);
+    border-radius: 6px;
+    gap:20px;
+}
+.box .left .maing{
+    width:100%;
+}
+.box .left .maing img{
+    height:380px;
+    width:460px;
+    display:flex;
+    margin:0 auto;
+    cursor: pointer;
+}
+.box .left .moreg img:hover{
+    border:1px solid rgba(53, 50, 50, 0.315);
+}
+.box .left .moreg img{
+    height:112px;
+    display:inline-block;
+    border:2px solid rgba(158, 158, 158, 0.096);
+    cursor: pointer;
+}
+.box .right{
+    width:50%;
+    height:400px;
+    padding:4px;
+    margin:4px;
+}
+.box .right .page{
+    margin:12px 8px;
+    letter-spacing: 1px;
+}
+.box .right h1{
+    display:inline-block;
+    margin:8px;
+}
+.box .right .price{
+    font-weight: 600;
+    font-size: 18px;
+    margin: 6px 8px;
+}
+.box .right select{
+    border:1px solid rgba(207, 38, 38, 0.425);
+    border-radius: 3px;
+    outline: none;
+    padding:6px 12px;
+    margin:4px;
+}
+.box .right .sub{
+    display:flex;
+    width:180px;
+    gap:10px;
+    margin:14px 0;
+}
+.box .right .sub form{
+    display:flex;
+    width:180px;
+    gap:10px;
+    margin:14px 0;
+}
+.box .right .sub .amount{
+    border:1px solid rgba(207, 38, 38, 0.425);
+    width:32px;
+    height:34px;
+    text-align: center;
+    line-height: 34px;
+    border-radius: 4px;;
+    font-weight:bold;
+}
+.box .right .sub button{
+    background:  rgb(248, 55, 7);
+    color:#fff;
+    border:none;
+    outline:none;
+    padding:10px 28px;
+    border-radius: 24px;
+    cursor: pointer;
+}
+.box .right .sub button:hover{
+    background: rgb(228, 49, 4);
+}
+.box .right .det{
+    margin:8px 0;
+}
+.box .right .det h3{
+    padding:12px 4px;
+}
+.box .right .det h3 i{
+    margin: 0 8px;
+    color:rgba(204, 49, 2, 0.877);
+}
+.box .right .det .info{
+    padding:4px;
+    text-align: justify;
+}
+.container{
+    width:80%;
+    margin: 80px auto;
+}
+.container .morep{
+    margin:0 100px;
+    font-weight: 600;
+    font-size: 20px;
+}
+.container .moreproduct{
+    height:300px;
+    display:flex;
+    padding: 0 80px;
+}
+.container .moreproduct .show{
+    height:190px;
+    width:260px;
+    display:flex;
+    align-items: center;
+    flex-direction: column;
+}
+.container .moreproduct .show .proimg img{
+    border:2px solid rgba(158, 158, 158, 0.096);
+    background: #fff;
+    height:190px;
+    cursor: pointer;
+}
+.container .moreproduct .show .pro-det{
+    padding: 0 24px;
+}
+.container .moreproduct .show .pro-det p{
+    margin: 4px 0;
+}
+.container .moreproduct .show .pro-det p i{
+    color:rgb(223, 109, 16);
+}

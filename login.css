@@ -1,0 +1,130 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 90vh;
+    margin: 0;
+}
+
+.login-container {
+    margin-bottom: 12px;
+}
+.logo{
+    display:flex;
+    justify-content: space-around;
+    margin-bottom: 12px;
+}
+.logo img{
+    height:80px;
+    border-radius:50%;
+    margin: 0 4px;
+}
+
+.inp{
+    background-color: rgba(240, 240, 240, 0.438);
+    padding: 20px;
+    border-radius: 8px;
+    border:1px solid rgba(148, 146, 146, 0.322);
+}
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    margin-bottom: 12px;
+    font-size: 14px;
+    display:block;
+}
+
+.line{
+    display:flex;
+    justify-content: space-between;
+}
+
+input {
+    width:280px;
+    height:34px;
+    margin-bottom: 15px;
+    padding: 4px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    outline:none;
+}
+
+button {
+    padding: 4px;
+    width:280px;
+    height:34px;
+    background-color: #246825;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    width: 280px;
+    font-size: bold;
+}
+
+button:hover {
+    background-color: #216122;
+}
+p{
+    margin:8px 0;
+    display:flex;
+    font-size: 14px;
+    text-align: center;
+    justify-content: center;
+}
+
+p .login {
+    text-align: center;
+    display: block;
+    color: #3437fa;
+    text-decoration: none;
+    font-size: 13px;
+    padding:0 4px;
+}
+
+p .login:hover {
+    text-decoration: underline;
+}
+
+/*sign up*/
+.forgot-password {
+    text-align: center;
+    display: block;
+    color: #3437fa;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+.forgot-password:hover {
+    text-decoration: underline;
+}
+
+/*email verify*/
+.serve{
+    display:flex;
+    flex-direction: column;
+    background-color: rgba(240, 240, 240, 0.582);
+    padding: 8px;
+    border-radius: 8px;
+    border:1px solid rgba(148, 146, 146, 0.322);
+    margin-bottom: 6px;
+}
+.serve h4{
+    display:inline-block;
+    text-align: center;
+    margin:8px;
+
+}
+.serve .msg{
+    margin:0 0 12px 0;
+    padding:0 4px;
+}
